@@ -1,12 +1,10 @@
 .git
 .github
 .env
-.venv
+.env.*
 __pycache__
-.pytest_cache
-.ruff_cache
+*.pyc
 *.db
-*.sqlite
-logs
-uploads
-backups
+*.sqlite*
+tests
+README*.md

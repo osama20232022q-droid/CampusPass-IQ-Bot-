@@ -1,18 +1,13 @@
-from __future__ import annotations
-
 from aiogram import Router
 
-from app.handlers import admin, fallback, help, menu, start, support
+from app.handlers import admin, menu, registration, start, support
 
 
-def build_root_router() -> Router:
+def build_router() -> Router:
     router = Router(name="root")
-    router.include_routers(
-        start.router,
-        help.router,
-        support.router,
-        admin.router,
-        menu.router,
-        fallback.router,
-    )
+    router.include_router(start.router)
+    router.include_router(registration.router)
+    router.include_router(menu.router)
+    router.include_router(support.router)
+    router.include_router(admin.router)
     return router

@@ -1,1 +1,1 @@
-"""CampusPass IQ bot package."""
+"""CampusPass IQ Telegram bot package."""

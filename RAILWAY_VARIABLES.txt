@@ -1,0 +1,36 @@
+# افتح Railway > worker > Variables > Raw Editor
+# عدّل القيم بعد علامة = ثم الصق الكتلة كاملة.
+# لا تضع علامة @ في SUPPORT_USERNAME.
+
+BOT_TOKEN=ضع_توكن_البوت_هنا
+ADMIN_IDS=ضع_معرفك_الرقمي_هنا
+SUPPORT_USERNAME=ضع_معرف_الدعم_هنا
+DATABASE_URL=${{Postgres.DATABASE_URL}}
+
+BOT_NAME=CampusPass IQ Bot
+BOT_SHORT_DESCRIPTION=Student subscriptions and digital services
+BOT_DESCRIPTION=بوت اشتراكات وخدمات طلابية يجمع العروض والطلبات والدعم في مكان واحد.
+WELCOME_PHOTO=
+
+WELCOME_TEXT=مرحباً بك في CampusPass IQ Bot\nمنصة الاشتراكات والخدمات الطلابية.
+HELP_TEXT=اختر القسم المطلوب من القائمة الرئيسية. عند وجود مشكلة استخدم زر المساعدة أو تواصل مع الدعم.
+SUPPORT_TEXT=اكتب مشكلتك بالتفصيل وسيتم إنشاء تذكرة دعم ومتابعتها.
+PRIVACY_TEXT=نستخدم بياناتك فقط لتقديم الخدمة وإدارة الطلبات والدعم.
+TERMS_TEXT=يجب إدخال معلومات صحيحة والالتزام بشروط كل عرض ومزود خدمة.
+NO_OFFERS_TEXT=لا توجد عروض متاحة حالياً. سيتم إشعارك عند إضافة عروض جديدة.
+
+BTN_SERVICES=🛍 الاشتراكات والخدمات
+BTN_PROFILE=👤 معلوماتي
+BTN_OFFERS=🔥 العروض
+BTN_ORDERS=📦 طلباتي
+BTN_POINTS=🎁 نقاطي ودعواتي
+BTN_HELP=💬 المساعدة
+BTN_ADMIN=🛡 لوحة الإدارة
+
+ENVIRONMENT=production
+LOG_LEVEL=INFO
+TIMEZONE=Asia/Baghdad
+REQUIRE_POSTGRES_IN_PRODUCTION=true
+REGISTRATION_REQUIRED=true
+ENABLE_AI=false
+GEMINI_API_KEY=

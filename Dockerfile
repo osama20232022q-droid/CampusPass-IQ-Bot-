@@ -15,4 +15,4 @@ COPY . .
 RUN chown -R bot:bot /app
 USER bot
 
-CMD ["sh", "-c", "alembic upgrade head && python -m app.main"]
+CMD ["python", "-m", "app.main"]
